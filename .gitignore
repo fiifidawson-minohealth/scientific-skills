@@ -13,5 +13,6 @@ main.py
 __pycache__/
 
 .env
+venv/
 
 scan_skills.py
